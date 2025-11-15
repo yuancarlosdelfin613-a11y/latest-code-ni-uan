@@ -1,0 +1,298 @@
+  /* Import Google Font for heading */
+  @import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+  /* Base reset and body styles */
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0c0c0c url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+    color: #fff;
+  }
+
+  /* Header with background image and overlay - unchanged as requested */
+  header {
+    position: relative;
+    height: 50vh; /* Full viewport height */
+    background-image: url('header11.png'); /* Replace with your image URL or local path */
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+    color: white;
+  }
+
+  /* Dark overlay for better logo visibility */
+  header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6); /* 60% opacity black */
+    z-index: 1;
+  }
+
+  /* Navigation panel immediately below header */
+  nav {
+    background-color: #000000; /* Black */
+    display: flex;
+    justify-content: center;
+    padding: 0.75rem 2rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.6);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 2rem;
+  }
+
+  nav ul li a {
+    color: #d4af37; /* Gold */
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+    font-family: 'Poppins', sans-serif;
+    transition: color 0.3s ease;
+  }
+
+  nav ul li a:hover,
+  nav ul li a:focus {
+    color: #f0d974; /* lighter gold on hover */
+    outline: none;
+  }
+
+  /* Optional: Smooth scroll behavior for anchors */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Responsive Navigation for small screens */
+  @media (max-width: 600px) {
+    nav ul {
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    nav ul li a {
+      font-size: 1rem;
+    }
+  }
+
+  /* --- HELLO TAMARAWS Section --- */
+  .hello-tamaraws {
+    position: relative;
+    background: transparent; /* already body has starry background */
+    padding: 60px 40px 80px;
+    min-height: 450px;
+    max-width: 960px;
+    margin: 3rem auto 6rem;
+    font-family: 'Poppins', sans-serif;
+    border-radius: 12px;
+    overflow: visible;
+    color: white;
+    box-shadow: 0 0 38px 4px rgba(255, 255, 255, 0.1);
+  }
+
+  .hello-tamaraws .container {
+    position: relative;
+    max-width: 900px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: flex-start;
+    justify-content: space-between;
+    color: white;
+  }
+
+  /* Text block on left */
+  .hello-tamaraws .text-block {
+    flex: 1 1 45%;
+    max-width: 45%;
+  }
+
+  /* Handwritten-style heading */
+  .hello-tamaraws h2 {
+    font-family: 'Shadows Into Light', cursive;
+    font-size: 3rem;
+    margin-bottom: 0.4rem;
+    color: #d4af37; /* gold accent */
+  }
+
+  .hello-tamaraws .intro {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 3rem;
+    color: #ccc;
+  }
+
+  /* Photos container on right, side by side */
+  .hello-tamaraws .photos-row {
+    flex: 1 1 50%;
+    max-width: 50%;
+    display: flex;
+    gap: 1.5rem;
+    justify-content: flex-end;
+  }
+
+  /* Polaroid style photos */
+  .hello-tamaraws .photo {
+    background: white;
+    padding: 8px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+    width: 47%;
+    max-width: 280px;
+    max-height: 300px;
+  }
+
+  .hello-tamaraws .photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+    filter: brightness(0.9);
+    object-fit: cover;
+    transform: none !important;
+  }
+
+  /* Quote below photos */
+  .hello-tamaraws .quote {
+    margin-top: 1rem;
+    max-width: 100%;
+    font-style: italic;
+    font-size: 1rem;
+    color: #ddd;
+    line-height: 1.5;
+    text-align: right;
+  }
+
+
+  /* Responsive */
+  @media (max-width: 700px) {
+    .hello-tamaraws .container {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hello-tamaraws .text-block,
+    .hello-tamaraws .photos-row {
+      max-width: 100%;
+      flex: 1 1 100%;
+      justify-content: center;
+    }
+
+    .hello-tamaraws .photos-row {
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .hello-tamaraws .photo {
+      width: 45vw;
+      max-width: none;
+      max-height: none;
+    }
+
+    .hello-tamaraws .quote {
+      text-align: center;
+      margin-top: 2rem;
+    }
+  }
+ 
+
+
+  .articles {
+    margin-left: auto;
+    margin-right: auto;
+    background-color: black;
+    align-items: center;
+    width: 700px;
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 18px;
+
+}
+.logo img {
+    margin-left: 20px;
+}
+
+.TitleArticles {
+        text-align: center;
+    margin-left: 120px;
+    }
+
+.TitleArticles p {
+    color: rgb(227, 227, 227);
+}
+
+
+.articles h2 {
+    text-align: center;
+
+}
+
+.DescriptionArticles {
+    color: black;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    height: 270px;
+    background-color: rgb(230, 230, 230);
+    border-radius: 18px;
+}
+
+.DescriptionArticles p {
+    margin: 50px;
+    font-size: 18px;
+}
+
+
+.articleTwo {
+    margin-top: 180px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.titleArticleTwo {
+    text-align: center;
+}
+
+.titleArticleTwo p {
+    color: rgb(217, 217, 217);
+}
+
+
+
+.articleThree {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+
+
+.articleFour  {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+.titleFour {
+    padding: 30px;
+}
+
+.titeFour p,h2 {
+    margin-left: 50px;
+}
